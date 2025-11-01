@@ -1,0 +1,15 @@
+:root{--bg:#0b0f14;--card:#121823;--text:#e6edf3;--muted:#9da7b3;--accent:#2ea043;--border:#243041}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;}
+.container{max-width:960px;margin:0 auto;padding:24px}
+.header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.badge{background:var(--card);border:1px solid var(--border);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px}
+.league{margin-top:18px}
+.league h3{margin:0 0 8px 0;font-size:16px;color:#c9d1d9}
+.match{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px dashed #1d2633}
+.match:last-child{border-bottom:none}
+.teams{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.kickoff{color:var(--muted);font-variant-numeric:tabular-nums}
+.footer{margin-top:24px;color:var(--muted);font-size:12px}
